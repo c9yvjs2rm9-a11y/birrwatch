@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-04T17:07:38+00:00",
+  "generated_at": "2026-12-05T14:29:48+00:00",
   "version": 1,
   "disclaimer": "Indicative rates collected from published bank rate sheets. Confirm with the bank before transacting."
  },
@@ -8,7 +8,7 @@
   "NBE": {
    "name": "National Bank of Ethiopia",
    "type": "official",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "ERCA": {
    "name": "Customs valuation rate \u2014 ERCA",
@@ -18,7 +18,7 @@
   "CBE": {
    "name": "Commercial Bank of Ethiopia",
    "type": "bank",
-   "fetched_at": "2026-12-04T06:04:21+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "AWB": {
    "name": "Awash Bank",
@@ -28,122 +28,122 @@
   "DBL": {
    "name": "Dashen Bank",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "BOA": {
    "name": "Bank of Abyssinia",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "CBO": {
    "name": "Cooperative Bank of Oromia",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "P2P": {
    "name": "USDT/ETB \u2014 parallel market (ebr.exchange (indicative spread); indicative)",
    "type": "market",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "ORB": {
    "name": "Oromia Bank",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "ABY": {
    "name": "Abay Bank",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "ZEM": {
    "name": "Zemen Bank",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "AHB": {
    "name": "Ahadu Bank",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "DBE": {
    "name": "Development Bank of Ethiopia",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "GLB": {
    "name": "Global Bank Ethiopia",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "SQB": {
    "name": "Siinqee Bank",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "AMM": {
    "name": "Ammann Forex Bureau",
    "type": "bureau",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "AYO": {
    "name": "AYOTAN Forex Bureau",
    "type": "bureau",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "HAR": {
    "name": "Haron Forex Bureau",
    "type": "bureau",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "TAY": {
    "name": "Taypay Forex Bureau",
    "type": "bureau",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "NIB": {
    "name": "Nib International Bank",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "WGB": {
    "name": "Wegagen Bank",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "HIB": {
    "name": "Hibret Bank",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "BUN": {
    "name": "Bunna Bank",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "ENB": {
    "name": "Enat Bank",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "ZZB": {
    "name": "ZamZam Bank",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "AIB": {
    "name": "Addis International Bank",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "AMB": {
    "name": "Amhara Bank",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "ANB": {
    "name": "Anbesa International Bank",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "GDB": {
    "name": "Gadaa Bank",
@@ -153,57 +153,57 @@
   "HJB": {
    "name": "Hijra Bank",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "OMO": {
    "name": "Omo Bank",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "RMB": {
    "name": "Rammis Bank",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "SHB": {
    "name": "Shabelle Bank",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "TSB": {
    "name": "Tsedey Bank",
    "type": "bank",
-   "fetched_at": "2026-12-03T05:14:56+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "THB": {
    "name": "Tsehay Bank",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "ROO": {
    "name": "Rooha Forex Bureau",
    "type": "bureau",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "BRH": {
    "name": "Berhan Bank",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "GOH": {
    "name": "Goh Betoch Bank",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "SKB": {
    "name": "Siket Bank",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   },
   "SDB": {
    "name": "Sidama Bank",
    "type": "bank",
-   "fetched_at": "2026-12-04T17:07:38+00:00"
+   "fetched_at": "2026-12-05T14:29:48+00:00"
   }
  },
  "rates": [
@@ -240,14 +240,14 @@
   {
    "source": "BOA",
    "currency": "USD",
-   "buy": 161.6983,
-   "sell": 164.9323
+   "buy": 161.7033,
+   "sell": 164.9374
   },
   {
    "source": "CBO",
    "currency": "USD",
-   "buy": 163.1558,
-   "sell": 166.4189
+   "buy": 163.1608,
+   "sell": 166.424
   },
   {
    "source": "DBL",
@@ -270,8 +270,8 @@
   {
    "source": "BOA",
    "currency": "EUR",
-   "buy": 188.1607,
-   "sell": 191.9239
+   "buy": 188.1657,
+   "sell": 191.929
   },
   {
    "source": "DBL",
@@ -294,8 +294,8 @@
   {
    "source": "BOA",
    "currency": "GBP",
-   "buy": 215.5705,
-   "sell": 219.8819
+   "buy": 215.5735,
+   "sell": 219.885
   },
   {
    "source": "BOA",
@@ -312,14 +312,14 @@
   {
    "source": "CBE",
    "currency": "GBP",
-   "buy": 214.7202,
-   "sell": 219.0146
+   "buy": 210.7144,
+   "sell": 214.9287
   },
   {
    "source": "P2P",
    "currency": "USDT",
-   "buy": 192.95,
-   "sell": 194.11
+   "buy": 191.59,
+   "sell": 192.75
   },
   {
    "source": "AWB",
@@ -384,8 +384,8 @@
   {
    "source": "ZEM",
    "currency": "USD",
-   "buy": 161.4501,
-   "sell": 164.6791
+   "buy": 161.4551,
+   "sell": 164.6842
   },
   {
    "source": "ZEM",
@@ -396,8 +396,8 @@
   {
    "source": "ZEM",
    "currency": "AED",
-   "buy": 43.9583,
-   "sell": 44.8375
+   "buy": 43.9597,
+   "sell": 44.8389
   },
   {
    "source": "ZEM",
@@ -486,8 +486,8 @@
   {
    "source": "SQB",
    "currency": "USD",
-   "buy": 161.9034,
-   "sell": 165.1415
+   "buy": 161.9035,
+   "sell": 165.1416
   },
   {
    "source": "SQB",
@@ -582,14 +582,14 @@
   {
    "source": "HAR",
    "currency": "EUR",
-   "buy": 200.0,
-   "sell": 204.0
+   "buy": 204.0,
+   "sell": 208.08
   },
   {
    "source": "TAY",
    "currency": "USD",
-   "buy": 183.9998,
-   "sell": 187.6798
+   "buy": 184.9998,
+   "sell": 188.6998
   },
   {
    "source": "TAY",
@@ -666,26 +666,26 @@
   {
    "source": "WGB",
    "currency": "SAR",
-   "buy": 43.4129,
-   "sell": 44.2811
+   "buy": 43.3966,
+   "sell": 44.2645
   },
   {
    "source": "WGB",
    "currency": "GBP",
-   "buy": 211.2488,
-   "sell": 215.4738
+   "buy": 211.5746,
+   "sell": 215.8061
   },
   {
    "source": "WGB",
    "currency": "CNY",
-   "buy": 24.435,
-   "sell": 24.9237
+   "buy": 24.4351,
+   "sell": 24.9238
   },
   {
    "source": "HIB",
    "currency": "USD",
-   "buy": 162.3917,
-   "sell": 165.6395
+   "buy": 162.3967,
+   "sell": 165.6446
   },
   {
    "source": "HIB",
@@ -702,8 +702,8 @@
   {
    "source": "BUN",
    "currency": "USD",
-   "buy": 162.4455,
-   "sell": 165.6944
+   "buy": 162.4505,
+   "sell": 165.6995
   },
   {
    "source": "BUN",
@@ -733,8 +733,8 @@
   {
    "source": "ENB",
    "currency": "USD",
-   "buy": 161.9914,
-   "sell": 165.2312
+   "buy": 161.9969,
+   "sell": 165.2368
   },
   {
    "source": "ZZB",
@@ -957,14 +957,14 @@
   {
    "source": "TSB",
    "currency": "USD",
-   "buy": 162.323,
-   "sell": 165.5695
+   "buy": 162.378,
+   "sell": 165.6256
   },
   {
    "source": "TSB",
    "currency": "GBP",
-   "buy": 211.3932,
-   "sell": 215.6211
+   "buy": 210.7017,
+   "sell": 214.9157
   },
   {
    "source": "THB",
@@ -987,44 +987,44 @@
   {
    "source": "ROO",
    "currency": "USD",
-   "buy": 184.52,
-   "sell": 188.2104
+   "buy": 185.02,
+   "sell": 188.7204
   },
   {
    "source": "ROO",
    "currency": "EUR",
-   "buy": 199.11,
-   "sell": 203.0922
+   "buy": 199.12,
+   "sell": 203.1024
   },
   {
    "source": "ROO",
    "currency": "AED",
-   "buy": 49.55,
-   "sell": 50.541
+   "buy": 49.54,
+   "sell": 50.5308
   },
   {
    "source": "ROO",
    "currency": "SAR",
-   "buy": 48.22,
-   "sell": 49.1844
+   "buy": 48.23,
+   "sell": 49.1946
   },
   {
    "source": "ROO",
    "currency": "GBP",
-   "buy": 239.21,
-   "sell": 243.9942
+   "buy": 239.22,
+   "sell": 244.0044
   },
   {
    "source": "ROO",
    "currency": "CNY",
-   "buy": 26.36,
-   "sell": 26.8872
+   "buy": 26.37,
+   "sell": 26.8974
   },
   {
    "source": "WGB",
    "currency": "EUR",
-   "buy": 176.2579,
-   "sell": 179.7831,
+   "buy": 176.3719,
+   "sell": 179.8994,
    "flag": "stale"
   },
   {
@@ -1055,8 +1055,8 @@
   {
    "source": "TSB",
    "currency": "EUR",
-   "buy": 181.843,
-   "sell": 185.4799
+   "buy": 181.8435,
+   "sell": 185.4804
   },
   {
    "source": "ZZB",
@@ -1109,32 +1109,32 @@
   {
    "source": "SDB",
    "currency": "USD",
-   "buy": 162.3782,
-   "sell": 165.6258
+   "buy": 162.4282,
+   "sell": 165.6768
   },
   {
    "source": "SDB",
    "currency": "EUR",
-   "buy": 184.1299,
-   "sell": 187.8122
+   "buy": 184.13,
+   "sell": 187.8123
   },
   {
    "source": "SDB",
    "currency": "AED",
-   "buy": 45.4412,
-   "sell": 46.3498
+   "buy": 45.4413,
+   "sell": 46.3499
   },
   {
    "source": "SDB",
    "currency": "GBP",
-   "buy": 208.5063,
-   "sell": 212.6762
+   "buy": 208.5064,
+   "sell": 212.6763
   },
   {
    "source": "SDB",
    "currency": "CNY",
-   "buy": 23.5562,
-   "sell": 24.0271
+   "buy": 23.5563,
+   "sell": 24.0272
   },
   {
    "source": "CBE",
@@ -1329,20 +1329,20 @@
   {
    "source": "BRH",
    "currency": "EUR",
-   "buy": 186.028,
-   "sell": 189.7486
+   "buy": 185.2156,
+   "sell": 188.9199
   },
   {
    "source": "BRH",
    "currency": "GBP",
-   "buy": 213.6399,
-   "sell": 217.9127
+   "buy": 213.3763,
+   "sell": 217.6438
   },
   {
    "source": "BRH",
    "currency": "AED",
-   "buy": 44.2359,
-   "sell": 45.1206
+   "buy": 44.2371,
+   "sell": 45.1218
   },
   {
    "source": "BRH",
@@ -1401,20 +1401,20 @@
   {
    "source": "HIB",
    "currency": "AED",
-   "buy": 44.2063,
-   "sell": 45.0904
+   "buy": 44.2076,
+   "sell": 45.0918
   },
   {
    "source": "HIB",
    "currency": "CNY",
-   "buy": 24.411,
-   "sell": 24.8992
+   "buy": 24.4117,
+   "sell": 24.8999
   },
   {
    "source": "ORB",
    "currency": "SAR",
-   "buy": 44.3705,
-   "sell": 45.2579
+   "buy": 44.3658,
+   "sell": 45.2531
   }
  ],
  "stale_since": {
